@@ -1,6 +1,6 @@
 # gld-kiln-python
 
-[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
 
 A from-scratch Kiln codec for Python. The runtime and the code generator are Python. They do not wrap, link, or vendor a C, C++, or Rust Kiln library.
 
